@@ -1,0 +1,22 @@
+{
+	"name": "cloudflare-feedback-bot",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-09-27",
+  
+	"observability": {
+	  "enabled": true
+	},
+  
+	"ai": {
+	  "binding": "AI"
+	},
+
+	"d1_databases": [
+	  {
+		"binding": "DB",
+		"database_name": "feedback-db",
+		"database_id": "e5d4642a-23bf-4abb-b054-dcacf631a3c3"
+	  }
+	]
+  }
+  
